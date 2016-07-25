@@ -7,8 +7,15 @@
  * Grove System http://www.seeedstudio.com/wiki/Grove_System など活用したい
 * 数回実施したい
 * IoTを感じられるものとして
- * １回目は：Raspberry Pi+CameraでGoogle Cloud View
- * Grove 
+ * １回目は：Raspberry Pi + Pi Camera + Node-REDでGoogle Cloud Vision https://cloud.google.com/vision/
+  * カメラで撮影してGoogle Cloud Visionになげる
+   * 画像分析（写ったものを判別）
+   * OCR
+   * 人物、表情認識
+  * できた人にはオプション
+   * 物理シャッター
+   * 結果をしゃべらせる
+ * ２回目以降は参加者の意見も聞きつつ検討。
 
 ## 開催概要
  * 対象：社内限定
