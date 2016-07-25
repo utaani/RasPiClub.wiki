@@ -14,6 +14,9 @@
  * 対象：社内限定
  * 定員：最大20名
  * 条件：自前のRaspberry Pi 2/3、操作用PCを持参できる方
+  * HDMI ディスプレイ+USB Keyboard/Mouse
+   * ↑会場への持ち込みが大変なのでVNCでリモートログインしたい。あらかじめ導入。
+   * IPアドレスどうするか？ mDNSだとMac/Windows10はいけるがWindows7だと [Bonjour Print Services](https://support.apple.com/kb/DL999?locale=ja_JP&viewlocale=ja_JP)が必要。
   * 購入あっせんも実施
    * 「スイッチサイエンスエイドステーション」 https://www.switch-science.com/info/aidstation/
  * 事務局が提供するもの
@@ -23,9 +26,12 @@
   * LAN環境(Raspberry Pi用に有線、PC用に無線)
    * HUB/LANケーブルを用意
 
-## スケジュール
+## １回目スケジュール
 * ７月中 内容の決定
-* 8/1 募集 
-
+* 8/1 募集 (8/5まで)
+* 夏休み期間に「予習」をおねがいしたい
+ * カリキュラムの公開
+ * Google Cloud Platform https://cloud.google.com/ のアカウント作成
+ * 
 
   
